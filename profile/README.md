@@ -1,4 +1,4 @@
-# Oakprow™ Labs
+# Oakprow™
 
 **Open-source infra for AI agents**
 
