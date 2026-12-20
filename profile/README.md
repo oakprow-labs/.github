@@ -1,8 +1,10 @@
 # Oakprow™
 
+**Oakprow™** is the open-source and software arm of **[Tiphys Labs™](https://github.com/tiphyslabs)**.
+
 **Open-source infra for AI agents**
 
-Oakprow™ builds open-source infrastructure for AI agents. rcad-kernel is a CAD
+Oakprow builds open-source infrastructure for AI agents. rcad-kernel is a CAD
 kernel made for agents to drive, and voco-rs is a full-duplex pipeline for
 real-time voice, built to work with agent teams and orchestrators. Everything
 is developed in the open on GitHub.
@@ -10,7 +12,8 @@ is developed in the open on GitHub.
 ## Projects
 
 - **[rcad-kernel](https://github.com/oakprow-labs/rcad-kernel)**: an exact
-  B-rep CAD kernel, written from scratch in Rust. Experimental.
+  B-rep CAD kernel for agent-driven modeling, written from scratch in Rust.
+  Experimental.
 - **[voco-rs](https://github.com/oakprow-labs/voco-rs)**: a full-duplex voice
   pipeline for AI, written in Rust: connect the speech-to-text, LLM and
   text-to-speech models of your choice. Pre-alpha.
