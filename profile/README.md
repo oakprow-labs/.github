@@ -1,6 +1,6 @@
 # Oakprow™
 
-**Oakprow™** is the open-source and software arm of **[Tiphys Labs™](https://github.com/tiphyslabs)**.
+**Oakprow™** is the software arm of **[Tiphys Labs™](https://github.com/tiphyslabs)**.
 
 **Open-source infra for AI agents**
 
