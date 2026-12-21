@@ -10,3 +10,5 @@ Contributor License Agreement (`CLA.md`) before a contribution can be merged,
 and commits to the protected branches must be signed.
 
 Each repository's own `CONTRIBUTING.md` has its rules and the checks CI runs.
+
+Outside contributions are not open yet: pull requests from anyone who is not a member of the organisation are closed automatically.
