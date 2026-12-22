@@ -40,5 +40,8 @@ The licence defines what competes, and it includes free products. It also sets
 conditions, such as what must go with a copy you share. The `LICENSE` file in
 each repository holds the text. It decides; this summary does not change it.
 
+Companies interested in a use the licence does not cover can get in touch at
+<team@oakprow.com>.
+
 Earlier commits and releases of both repositories keep the licence they were
 published under.
