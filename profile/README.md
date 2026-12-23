@@ -36,16 +36,22 @@ repositories lists the checks to run before opening a pull request.
 
 ## Licence
 
-rcad-kernel and voco-rs are licensed under the Apache License 2.0 with
-Anti-Hypocrite Exclusion (see the `LICENSE` file in each repository). For
-everyone except the providers its exclusion names, it is the unmodified
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The
-exclusion bars Anthropic, PBC and anyone acting for it from any use of the
-code, and bars providers that train on others' work without permission and
-forbid customers from training on their outputs from using it to train or
-evaluate models. Anyone may still use any AI tool, including theirs, to work
-on the code. This is not an OSI-approved open-source licence, and the
-wording has not had legal review.
+rcad-kernel and voco-rs are source available under the
+[PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0).
+This is not an open-source licence, and OSI has not approved it.
+
+In short, anyone may use, change and share the software for any purpose,
+including commercial, except to provide a product that competes with the
+software, or with a product the licensor or its affiliates provide using it.
+The licence defines what competes, and it includes free products. It also sets
+conditions, such as what must go with a copy you share. The `LICENSE` file in
+each repository holds the text. It decides; this summary does not change it.
+
+Companies interested in a use the licence does not cover can get in touch at
+<team@oakprow.com>.
+
+Earlier commits and releases of both repositories keep the licence they were
+published under.
 
 harbormaster is source available, under your choice of the
 [PolyForm Small Business License 1.0.0](https://polyformproject.org/licenses/small-business/1.0.0)
