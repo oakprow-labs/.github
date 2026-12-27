@@ -21,44 +21,29 @@ Everything is developed in the open on GitHub.
   claim tasks through one small server, so they don't redo each other's work.
   Alpha.
 
-All three are works in progress: their APIs change without notice. An early
-alpha of harbormaster is on
-[crates.io](https://crates.io/crates/harbormaster); rcad-kernel and voco-rs
-are not published to a registry yet.
+All three are works in progress: their APIs change without notice. Alphas of
+harbormaster are on [crates.io](https://crates.io/crates/harbormaster);
+rcad-kernel and voco-rs are not published to a registry yet.
 
 ## Contributing
 
 For now, pull requests are accepted only from repository collaborators. Every
 contributor other than the project owner signs the project's Contributor
 License Agreement (`CLA.md` in rcad-kernel and voco-rs), and commits to the
-protected branches must be signed. The `CONTRIBUTING.md` in those two
-repositories lists the checks to run before opening a pull request.
+protected branches must be signed. The `CONTRIBUTING.md` in each repository has
+its rules.
 
 ## Licence
 
-rcad-kernel and voco-rs are source available under the
-[PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0).
-This is not an open-source licence, and OSI has not approved it.
+| Project | Licence |
+| --- | --- |
+| rcad-kernel | [GNU AGPL 3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html) from release 0.8.0 on. Release 0.7.0 is under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0). |
+| voco-rs | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| harbormaster | [GNU AGPL 3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html). Its client library, `harbormaster-client`, is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). |
 
-In short, anyone may use, change and share the software for any purpose,
-including commercial, except to provide a product that competes with the
-software, or with a product the licensor or its affiliates provide using it.
-The licence defines what competes, and it includes free products. It also sets
-conditions, such as what must go with a copy you share. The `LICENSE` file in
-each repository holds the text. It decides; this summary does not change it.
-
-Companies interested in a use the licence does not cover can get in touch at
-<team@oakprow.com>.
-
-Earlier commits and releases of both repositories keep the licence they were
+The AGPL and the Apache License are open-source licences; PolyForm Shield is
+not. The `LICENSE` file that comes with the code decides, and this summary does
+not change it. Earlier commits and releases keep the licence they were
 published under.
 
-harbormaster is source available, under your choice of the
-[PolyForm Small Business License 1.0.0](https://polyformproject.org/licenses/small-business/1.0.0)
-or the
-[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
-Neither is an open-source licence. In short, small companies within the first
-licence's size limits may use it for their business, and anyone may use it for
-noncommercial purposes. Its two `LICENSE` files hold the texts. They decide;
-this summary does not change them. `0.1.0-alpha.1`, the release on crates.io,
-stays under the licence it was published with.
+If your company needs other terms, write to <team@oakprow.com>.
