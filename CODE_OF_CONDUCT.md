@@ -13,5 +13,5 @@ Do not publish other people's private information.
 Maintainers may edit or remove comments and contributions, and may restrict
 participation, when behaviour breaks these rules.
 
-To report a problem, email team@oakprow.com. Do not report it in a public
+To report a problem, email helm@tiphyslabs.com. Do not report it in a public
 issue or pull request.

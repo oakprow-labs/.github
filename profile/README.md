@@ -46,4 +46,4 @@ not. The `LICENSE` file that comes with the code decides, and this summary does
 not change it. Earlier commits and releases keep the licence they were
 published under.
 
-If your company needs other terms, write to <team@oakprow.com>.
+If your company needs other terms, write to <helm@tiphyslabs.com>.
