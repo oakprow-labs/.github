@@ -12,7 +12,8 @@ Everything is developed in the open on GitHub.
 
 - **[rcad-kernel](https://github.com/oakprow-labs/rcad-kernel)**: an exact
   B-rep CAD kernel for agent-driven modeling, written from scratch in Rust.
-  Experimental.
+  Experimental, on crates.io as
+  [rcad-kernel](https://crates.io/crates/rcad-kernel).
 - **[voco-rs](https://github.com/oakprow-labs/voco-rs)**: a full-duplex voice
   pipeline for AI, written in Rust: connect the speech-to-text, LLM and
   text-to-speech models of your choice. Pre-alpha.
@@ -21,9 +22,9 @@ Everything is developed in the open on GitHub.
   claim tasks through one small server, so they don't redo each other's work.
   Alpha.
 
-All three are works in progress: their APIs change without notice. Alphas of
-harbormaster are on [crates.io](https://crates.io/crates/harbormaster);
-rcad-kernel and voco-rs are not published to a registry yet.
+All three are works in progress: their APIs change without notice. rcad-kernel
+0.9.0 and alphas of [harbormaster](https://crates.io/crates/harbormaster) are on
+crates.io; voco-rs is not published to a registry yet.
 
 ## Contributing
 
@@ -37,7 +38,7 @@ its rules.
 
 | Project | Licence |
 | --- | --- |
-| rcad-kernel | [GNU AGPL 3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html) from release 0.8.0 on. Release 0.7.0 is under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0). |
+| rcad-kernel | [GNU AGPL 3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html) from release 0.8.0 on. Release 0.7.0 is under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), and earlier releases are under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). |
 | voco-rs | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | harbormaster | [GNU AGPL 3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html). Its client library, `harbormaster-client`, is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). |
 
